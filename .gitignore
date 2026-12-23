@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.copilot-data/
+
+# Segredos: só o .env.example vai para o Git
+.env
+.env.*
+!.env.example
+
+.DS_Store
